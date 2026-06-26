@@ -1,0 +1,6 @@
+{
+  "name": "LumenPetals",
+  "description": "Premium luxury lighting brand offering elegant, energy-efficient, and designer lighting solutions for homes, offices, and commercial spaces. Light of Life.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
